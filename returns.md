@@ -1,3 +1,3 @@
 # Returns
 
-- Within 30 days, unused.
+- Within 30 days, unused, with the receipt.
