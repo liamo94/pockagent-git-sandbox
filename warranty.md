@@ -1,3 +1,3 @@
 # Warranty
 
-- One year.
+- Two years, parts and labour.
