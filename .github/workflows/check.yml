@@ -1,0 +1,20 @@
+name: Check
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  check:
+    name: Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # Fails when a file named FAIL is in the branch, so a test can turn the check red and back.
+      - run: test ! -e FAIL
+  extra:
+    name: Extra (not required)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # Fails when FAIL_EXTRA is there: a red check that isn't required.
+      - run: test ! -e FAIL_EXTRA
