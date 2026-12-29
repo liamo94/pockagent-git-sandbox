@@ -1,7 +1,7 @@
 # Shipping rates
 
 - UK: £3.50, 2–3 working days
-- Europe: £8.00, 3–5 working days (tracked)
+- Europe: £9.00, 3–5 working days (tracked)
 - Rest of the world: £15.00, 10–14 working days
 
 Orders over £50 ship free in the UK.
