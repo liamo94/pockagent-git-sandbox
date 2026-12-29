@@ -1,0 +1,3 @@
+# Warranty
+
+- One year.
